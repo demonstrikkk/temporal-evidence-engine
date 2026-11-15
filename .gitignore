@@ -54,3 +54,6 @@ editions/*/corpus/.cache/
 /film/.hyperframes/
 /film/node_modules/
 /film/*.mp4
+*.claude
+*.agents
+

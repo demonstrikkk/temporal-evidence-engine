@@ -1,7 +1,24 @@
+<div align="center">
+
 # Afterfact
 
-**Claim-level verification for AI answers, with the event date kept separate from
-the publication date.**
+**AI answers aren't true or false. Their claims are.**
+
+Afterfact takes an AI-generated answer, splits it into atomic claims, and checks each one against stored source text. Every verdict comes with a reason code and the evidence that produced it.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](backend/requirements.txt)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](backend)
+[![React 18](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB)](frontend)
+[![Evidence stored and cited](https://img.shields.io/badge/Evidence-Stored_%26_Cited-2F81F7?style=flat-square)](#the-rule-that-matters)
+
+[The rule that matters](#the-rule-that-matters) · [How it works](#how-the-work-gets-done) · [Quick start](#quick-start) · [Tests](#verifying-the-build) · [Evidence you can read](#evidence-you-can-look-at)
+
+</div>
+
+> **The short version**
+>
+> A newer article is not a change. A publication date is not an event date. A failed search is not a contradiction. Afterfact keeps those apart, then lets the rule table, not the model, decide between `supported`, `changed`, `contradicted` and `unverifiable`.
 
 An AI answer is not true or false. It is a set of claims that may have been
 supported when it was written, changed afterwards, been contradicted, or never
